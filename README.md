@@ -9,6 +9,8 @@ kitten fast asleep on its back on a white knitted cardigan on a wooden floor,
 front paws up in the air, pink toe beans showing, eyes closed, mouth open in a
 little sleepy yawn, warm sunlight. No props, no text, no other animals — just
 the kitten, big in the frame, so it reads clearly even at thumbnail size.
+The white cardigan makes the ginger fur stand out, and the belly-up pose
+with all four paws in the air is the whole joke of the picture.
 
 ## How it was made
 

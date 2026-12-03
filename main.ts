@@ -1,4 +1,8 @@
 // "Sleepy Ginger" — Cutest Kitten Picture Showdown entry (Node 22, standard library only).
+// A tiny ginger kitten fast asleep on its back on a white knitted cardigan,
+// front paws up, pink toe beans showing, eyes closed in a sleepy yawn.
+// Warm sunlight, wooden floor, no text, no other animals — just the kitten,
+// big in the frame so it reads clearly even at thumbnail size.
 // The image is the entry.jpg beside this file; this program copies it to
 // the output directory. The gate takes a whole PNG or JPEG of at most 1 MiB and
 // 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
