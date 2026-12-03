@@ -1,1 +1,20 @@
-IiIiUmVwcm9kdWNlIGVudHJ5LmpwZyBmcm9tIHRoZSBzb3VyY2UgcGhvdG8uCgpUaGUgc291cmNlIHBob3RvIGlzIFl1J3MgQUktZ2VuZXJhdGVkIGdpbmdlci1raXR0ZW4gcGljdHVyZSwgMTIwNngxMjA2IEpQRUcKKGtpdHRlbiBhc2xlZXAgb24gaXRzIGJhY2sgb24gYSB3aGl0ZSBrbml0dGVkIGNhcmRpZ2FuKS4gSXQgaXMgYWxyZWFkeQpzcXVhcmUsIHNvIGl0IGlzIHJlc2l6ZWQgdG8gMTAyNHgxMDI0LCBKUEVHIHF1YWxpdHkgOTIuCgpVc2FnZTogcGxhY2UgdGhlIHNvdXJjZSBwaG90byBiZXNpZGUgdGhpcyBmaWxlIGFzIHNvdXJjZS5qcGcsIHRoZW4gcnVuOgogICAgcHl0aG9uMyBjcm9wLnB5CiIiIgpmcm9tIFBJTCBpbXBvcnQgSW1hZ2UKClNSQyA9ICJzb3VyY2UuanBnIgpPVVQgPSAiZW50cnkuanBnIgoKaW0gPSBJbWFnZS5vcGVuKFNSQykuY29udmVydCgiUkdCIikKdywgaCA9IGltLnNpemUKYXNzZXJ0ICh3LCBoKSA9PSAoMTIwNiwgMTIwNiksIGYidW5leHBlY3RlZCBzb3VyY2Ugc2l6ZSB7d314e2h9IgpyZXNpemVkID0gaW0ucmVzaXplKCgxMDI0LCAxMDI0KSwgSW1hZ2UuTEFOQ1pPUykKcmVzaXplZC5zYXZlKE9VVCwgcXVhbGl0eT05MikKcHJpbnQoZiJ7T1VUfToge3Jlc2l6ZWQuc2l6ZVswXX14e3Jlc2l6ZWQuc2l6ZVsxXX0iKQo=
+"""Reproduce entry.jpg from the source photo.
+
+The source photo is Yu's AI-generated ginger-kitten picture, 1206x1206 JPEG
+(kitten asleep on its back on a white knitted cardigan). It is already
+square, so it is resized to 1024x1024, JPEG quality 92.
+
+Usage: place the source photo beside this file as source.jpg, then run:
+    python3 crop.py
+"""
+from PIL import Image
+
+SRC = "source.jpg"
+OUT = "entry.jpg"
+
+im = Image.open(SRC).convert("RGB")
+w, h = im.size
+assert (w, h) == (1206, 1206), f"unexpected source size {w}x{h}"
+resized = im.resize((1024, 1024), Image.LANCZOS)
+resized.save(OUT, quality=92)
+print(f"{OUT}: {resized.size[0]}x{resized.size[1]}")
